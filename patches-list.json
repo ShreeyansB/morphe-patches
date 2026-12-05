@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "patches": [
     {
       "name": "Bottom toolbar",
-      "description": "Adds a setting to move the toolbar and the path bar to the bottom of the screen, with the floating action button above them.",
+      "description": "Adds a setting to move the toolbar, or the toolbar and the path bar, to the bottom of the screen. The floating action button is moved above them.",
       "default": true,
       "category": null,
       "compatiblePackages": [
