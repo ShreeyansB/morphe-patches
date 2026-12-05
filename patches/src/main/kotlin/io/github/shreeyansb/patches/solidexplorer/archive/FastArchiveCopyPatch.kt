@@ -5,7 +5,7 @@ import app.morphe.patcher.patch.patch
 import io.github.shreeyansb.patches.solidexplorer.shared.Constants.COMPATIBILITY_SOLID_EXPLORER
 import io.github.shreeyansb.patches.solidexplorer.shared.Constants.EXTENSION_PATH
 import io.github.shreeyansb.patches.solidexplorer.shared.SettingSwitch
-import io.github.shreeyansb.patches.solidexplorer.shared.addSettingSwitches
+import io.github.shreeyansb.patches.solidexplorer.shared.addSettings
 
 @Suppress("unused")
 val fastArchiveCopyPatch = patch(
@@ -19,7 +19,7 @@ val fastArchiveCopyPatch = patch(
     extendWith(EXTENSION_PATH)
 
     execute {
-        addSettingSwitches(
+        addSettings(
             SettingSwitch(
                 key = "morphe_fast_archive_copy",
                 title = "Fast copy from archives",

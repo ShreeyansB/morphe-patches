@@ -35,3 +35,13 @@ internal object MainScreenPreferenceListenerFingerprint : Fingerprint(
     strings = listOf("bottom_context_toolbar", "force_single_column"),
     custom = { _, classDef -> classDef.type.startsWith("Lpl/solidexplorer/SolidExplorer") }
 )
+
+/**
+ * Item id of the adapter of the file lists, by the position in the list.
+ */
+internal object SectionedAdapterGetItemIdFingerprint : Fingerprint(
+    definingClass = "Lpl/solidexplorer/common/ordering/sections/SectionedAdapter;",
+    name = "getItemId",
+    returnType = "J",
+    parameters = listOf("I")
+)

@@ -8,7 +8,7 @@ Patches for [Morphe](https://morphe.software), for apps I use.
 |---|---|---|
 | Solid Explorer | Fix archive extract button | Extracting with the button inside an opened archive failed for every folder ("HRESULT: 0x1" for zip, "Requested file was not found" for 7z), as the files were written into the read only archive. |
 | Solid Explorer | Fast archive copy | Copying files out of an archive extracted each file separately, which takes hours for solid archives such as most 7z files. The selected files are now extracted in a single pass. Setting: Other preferences > Fast copy from archives. |
-| Solid Explorer | Bottom toolbar | Adds a setting to move the toolbar and the path bar to the bottom of the screen. The floating action button is moved above them. Setting: File lists > Toolbar at the bottom. |
+| Solid Explorer | Bottom toolbar | Adds a setting to move the toolbar, or the toolbar and the path bar, to the bottom of the screen. The floating action button is moved above them. Setting: File lists > Bars at the bottom. |
 
 ### How to use these patches
 
