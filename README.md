@@ -12,7 +12,13 @@ Patches for [Morphe](https://morphe.software), for apps I use.
 
 ### How to use these patches
 
-Download the `.mpp` file of the latest [release](https://github.com/ShreeyansB/morphe-patches/releases), then add it as a patch source in Morphe Manager, or use it with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop).
+Click the button below, or add this repo url to Morphe Manager: https://github.com/ShreeyansB/morphe-patches
+
+<a href="https://morphe.software/add-source?github=ShreeyansB/morphe-patches">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="32">
+</a>
+
+You can also download the `.mpp` file of the latest [release](https://github.com/ShreeyansB/morphe-patches/releases), and use it with Morphe Manager or [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop).
 
 ## 🩹 Patches list
 
