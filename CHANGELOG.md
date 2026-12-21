@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/ShreeyansB/morphe-patches/compare/v1.2.0...v1.3.0) (2026-12-21)
+
+### ✨ New Features
+
+* **Aerium - Restore tab groups:** Restore dropping a tab on another tab or group to group them ([9ab684a](https://github.com/ShreeyansB/morphe-patches/commit/9ab684ac1307e3eafab5004a04fad0d1fb6e6bc7))
+
 ## [1.2.0](https://github.com/ShreeyansB/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-21)
 
 ### ✨ New Features
