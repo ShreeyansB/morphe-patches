@@ -115,3 +115,92 @@ internal object TabSwitcherActionMenuItemFingerprint : Fingerprint(
         opcode(Opcode.CONST, location = MatchBeforeImmediately())
     )
 )
+
+private const val RECYCLER_VIEW = "Landroidx/recyclerview/widget/RecyclerView;"
+
+/**
+ * Drawing of a dragged card of the grid tab switcher (TabGridItemTouchHelperCallback.onChildDraw).
+ * Chromium sets the card the dragged card is over as the hovered card, so that dropping it there
+ * merges the cards into a tab group. Aerium finds the card, but always clears the hovered card.
+ */
+internal object TabGridDragChildDrawFingerprint : Fingerprint(
+    returnType = "V",
+    parameters = listOf(
+        "Landroid/graphics/Canvas;",
+        RECYCLER_VIEW,
+        "L",
+        "F",
+        "F",
+        "I",
+        "Z"
+    ),
+    filters = listOf(
+        fieldAccess(
+            definingClass = "Lorg/chromium/chrome/browser/tasks/tab_management/TabListRecyclerView;",
+            opcode = Opcode.SGET_BOOLEAN
+        ),
+        // TabListRecyclerView.getHoveredCardIndex(), inlined.
+        methodCall(definingClass = "Landroid/graphics/Rect;", name = "setIntersect"),
+        // Hovered card index.
+        fieldAccess(opcode = Opcode.IPUT, type = "I", location = MatchAfterWithin(25)),
+        // RecyclerView.findViewHolderForAdapterPosition().
+        methodCall(
+            definingClass = RECYCLER_VIEW,
+            parameters = listOf("I"),
+            location = MatchAfterImmediately()
+        ),
+        fieldAccess(opcode = Opcode.IGET, type = "I", location = MatchAfterImmediately()),
+        methodCall(
+            definingClass = RECYCLER_VIEW,
+            parameters = listOf("I"),
+            location = MatchAfterImmediately()
+        ),
+        // Selected card index.
+        fieldAccess(opcode = Opcode.IGET, type = "I", location = MatchAfterWithin(3)),
+
+        // Clears the hovered card index.
+        literal(-1),
+        fieldAccess(opcode = Opcode.IPUT, type = "I", location = MatchAfterImmediately()),
+        // Clears the hover of the previous hovered card.
+        opcode(Opcode.IF_EQ, location = MatchAfterImmediately()),
+        // TabListModel.updateHoveredCardForHover(int, boolean).
+        methodCall(
+            parameters = listOf("I", "Z"),
+            returnType = "V",
+            location = MatchAfterWithin(2)
+        )
+    )
+)
+
+/**
+ * Selection change of a card of the grid tab switcher, which merges the dragged card into the
+ * hovered card when the drag ends (TabGridItemTouchHelperCallback.onSelectedChanged).
+ * Used for the static helper methods of the callback, which have obfuscated names.
+ */
+internal object TabGridDragSelectedChangedFingerprint : Fingerprint(
+    returnType = "V",
+    strings = listOf("TabGrid.Drag.Start.", "TabGroup.Created.DropToMergeV2"),
+    filters = listOf(
+        opcode(Opcode.INSTANCE_OF),
+        // hasTabPropertiesModel(hoveredViewHolder).
+        methodCall(
+            returnType = "Z",
+            opcode = Opcode.INVOKE_STATIC,
+            location = MatchAfterWithin(2)
+        ),
+        // Layout type of the tab list.
+        fieldAccess(opcode = Opcode.IGET_BYTE, type = "B"),
+        // hasCollaboration(viewHolder).
+        methodCall(
+            returnType = "Z",
+            opcode = Opcode.INVOKE_STATIC,
+            location = MatchAfterWithin(3)
+        ),
+        // isPinnedRegularTab(viewHolder).
+        methodCall(
+            returnType = "Z",
+            opcode = Opcode.INVOKE_STATIC,
+            location = MatchAfterWithin(3)
+        )
+    )
+)
