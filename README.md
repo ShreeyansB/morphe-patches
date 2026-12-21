@@ -9,6 +9,7 @@ Patches for [Morphe](https://morphe.software), for apps I use.
 | Solid Explorer | Fix archive extract button | Extracting with the button inside an opened archive failed for every folder ("HRESULT: 0x1" for zip, "Requested file was not found" for 7z), as the files were written into the read only archive. |
 | Solid Explorer | Fast archive copy | Copying files out of an archive extracted each file separately, which takes hours for solid archives such as most 7z files. The selected files are now extracted in a single pass. Setting: Other preferences > Fast copy from archives. |
 | Solid Explorer | Bottom toolbar | Adds a setting to move the toolbar, or the toolbar and the path bar, to the bottom of the screen. The floating action button is moved above them. Setting: File lists > Bars at the bottom. |
+| Aerium | Restore tab groups | Aerium removed the menu items that create tab groups. This brings back "Open in new tab in group" when long-pressing a link, and "Add tab to new group" or "Add tab to group" when long-pressing a tab in the Grid tab switcher (Settings > Tab switcher > Grid). |
 
 ### How to use these patches
 
