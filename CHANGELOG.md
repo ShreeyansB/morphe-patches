@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/ShreeyansB/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-21)
+
+### ✨ New Features
+
+* **Aerium:** Add patch to restore tab groups ([62df383](https://github.com/ShreeyansB/morphe-patches/commit/62df383124d773002e6178e6414f28082d5e32a9))
+
 ## [1.1.0](https://github.com/ShreeyansB/morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-05)
 
 ### ✨ New Features

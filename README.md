@@ -24,11 +24,12 @@ You can also download the `.mpp` file of the latest [release](https://github.com
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.1.0](https://github.com/ShreeyansB/morphe-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.2.0](https://github.com/ShreeyansB/morphe-patches/releases/tag/v1.2.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Solid Explorer**](PATCHES.md#solid-explorer-plsolidexplorer2) | 3 | `3.6.6` | [`pl.solidexplorer2`](https://play.google.com/store/apps/details?id=pl.solidexplorer2) |
+| 1 | [**Aerium**](PATCHES.md#aerium-comaeriumbrowserandroid) | 1 | `160.0.8195.15` | [`com.aeriumbrowser.android`](https://play.google.com/store/apps/details?id=com.aeriumbrowser.android) |
+| 2 | [**Solid Explorer**](PATCHES.md#solid-explorer-plsolidexplorer2) | 3 | `3.6.6` | [`pl.solidexplorer2`](https://play.google.com/store/apps/details?id=pl.solidexplorer2) |
 <!-- PATCHES_END -->
 
 ## 🧑‍💻 Development
